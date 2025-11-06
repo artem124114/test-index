@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль пользователя</title>
+  <link rel="stylesheet" href="userstyles.css">
+</head>
+<body>
+
+  <header class="profile-header">
+    <img src="avatar.jpg" alt="Аватар пользователя" class="avatar">
+    <div class="header-info">
+      <h1>Имя Фамилия</h1>
+      <p>Веб-разработчик, люблю учиться и делиться знаниями</p>
+    </div>
+  </header>
+<!-- label  значение,стронг типо строго,форма-форма, input type=text ввод тип текст,
+    див тупо пустой конейнер а label for-значение для и тут введены значения,
+option-просто опциональный выбор из нескольких value(значений которые я ввел) -->
+  <main class="main-content">
+    <section class="profile-info">
+      <h2>Обо мне</h2>
+      <ul>
+        <li><strong>Город:</strong> Москва</li>
+        <li><strong>Возраст:</strong> 20</li>
+        <li><strong>Хобби</strong> Программирование</li>
+      </ul>
+    </section>
+
+    <section class="edit-form-section">
+      <h2>Редактировать профиль</h2>
+      <form class="profile-form">
+        <div class="form-group">
+          <label for="name">Имя:</label>
+          <input type="text" id="name" name="name" value="Имя Фамилия">
+        </div>
+
+        <div class="form-group">
+          <label for="status">Статус:</label>
+          <input type="text" id="status" name="status" value="Веб-разработчик, люблю учиться и делиться знаниями">
+        </div>
+
+        <div class="form-group">
+          <label for="city">Город:</label>
+          <select id="city" name="city">
+            <option value="Москва" selected>Москва</option>
+            <option value="Санкт-Петербург">Санкт-Петербург</option>
+            <option value="Новосибирск">Новосибирск</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Возраст:</label>
+          <input type="number" id="age" name="age" value="20">
+        </div>
+
+        <div class="form-group">
+          <label for="about">О себе:</label>
+          <textarea id="about" name="about" rows="4" resize="none">Программирование и дота — мои главные увлечения. Учусь новому каждый день.</textarea>
+        </div>
+
+        <button type="submit">Сохранить изменения</button>
+      </form>
+    </section>
+    <footer class="page-footer">
+    <p>&copy; 2025 Мой Профиль. Все права защищены.</p>
+  </footer>
+
+  </main>
+
+  
+</body>
+</html>
