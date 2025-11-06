@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+ <div class="cards">
+    <div class="card-item">
+        <img src="forcontact.jpg" alt="Директор">
+        <button class="info-btn">Показать информацию</button>
+        <div class="card-info" style="display: none;">
+            <h3>Директор</h3>
+            <p><strong>Должность:</strong> Генеральный директор</p>
+            <p><strong>Чем занимается:</strong> Управляет стратегией компании, принимает ключевые решения, отвечает за развитие и рост.</p>
+        </div>
+    </div>
+
+    <div class="card-item">
+        <img src="forcontact.jpg" alt="Замдиректор 1">
+        <button class="info-btn">Показать информацию</button>
+        <div class="card-info" style="display: none;">
+            <h3>Завуч</h3>
+            <p><strong>Должность:</strong> Заместитель директора по учебной работе</p>
+            <p><strong>Чем занимается:</strong> Контролирует учебный процесс, координирует преподавателей, внедряет новые методики.</p>
+        </div>
+    </div>
+
+    <div class="card-item">
+        <img src="forcontact.jpg" alt="Замдиректор 2">
+        <button class="info-btn">Показать информацию</button>
+        <div class="card-info" style="display: none;">
+            <h3>Администрация</h3>
+            <p><strong>Должность:</strong> Заместитель директора по административным вопросам</p>
+            <p><strong>Чем занимается:</strong> Отвечает за логистику, финансы, персонал и внутренние процессы.</p>
+        </div>
+    </div>
+
+    <div class="card-item">
+        <img src="forcontact.jpg" alt="Замдиректор 3">
+        <button class="info-btn">Показать информацию</button>
+        <div class="card-info" style="display: none;">
+            <h3>IT</h3>
+            <p><strong>Должность:</strong> Заместитель директора по IT и инновациям</p>
+            <p><strong>Чем занимается:</strong> Развивает цифровые платформы, внедряет технологии, управляет IT-проектами.</p>
+        </div>
+    </div>
+</div>
+<div>
+     <a class="position-link" href="javascript:history.back()">
+    <img src="png-klev-club-qfmq-p-knopka-nazad-png-2.png" alt="Назад">
+</div>
+<script>
+    document.querySelectorAll('.card-item').forEach(card => {
+        const btn = card.querySelector('.info-btn');
+        const info = card.querySelector('.card-info');
+
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation(); 
+            if (info.style.display === 'block') {
+                info.style.display = 'none';
+            } else {
+                info.style.display = 'block';
+            }
+        });
+    });
+    
+</script>
+</body>
+</html>

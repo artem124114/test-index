@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="registration.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="form-container">
+    <!-- тут имя -->
+    <form action="" method="post" style="display: flex; flex-direction: column;">
+  <label for="POST-name">Введите имя:</label>
+  <input id="POST-name" type="text" name="Имя" />
+<!-- тут почту -->
+  <form action="" method="post">
+  <label for="POST-mail">Введите почту</label>
+  <input id="POST-mail" type="email" name="Почта" />
+  <!-- тут пароль -->
+     <form action="" method="post">
+  <label for="POST-number">Введите пароль</label>
+  <input id="POST-number" type="number" name="Пароль" />
+  <input type="submit" value="Отправить" />
+     </div>
+     <fieldset>
+  <legend>Выберите направление</legend>
+      <div class="form-container">
+  <div style="display: flex; flex-direction: column;">
+    <input type="checkbox" id="frontend" name="interest" value="frontend" />
+    <label for="frontend">Frontend</label>
+  </div>
+  <div style="display: flex; flex-direction: column;">
+    <input type="checkbox" id="backend" name="interest" value="backend" />
+    <label for="backend">Backend</label>
+  </div>
+  <div style="display: flex; flex-direction: column;">
+    <input type="checkbox" id="Data Science" name="interest" value="Data Science" />
+    <label for="Data Science">Data Science</label>
+  </div>
+  <div style="display: flex; flex-direction: column;">
+    <input type="checkbox" id="DevOps" name="interest" value="DevOps" />
+    <label for="DevOps">DevOps</label>
+  </div>
+  <div style="display: flex; flex-direction: column;">
+    <input type="checkbox" id="PersDannie" name="interest" value="PersDannie" />
+    <label for="PersDannie">Соглашаетесь ли вы на обработку персональных данных?</label>
+  </div>
+  <input type="submit" value="Отправить" />
+  </div>
+</fieldset>
+</form>
+</form>
+</form>
+</body>
+</html>
